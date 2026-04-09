@@ -1,0 +1,15 @@
+db/*.db
+db/*.sqlite
+db/*.sqlite3
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.log
+Thumbs.db
+.DS_Store
